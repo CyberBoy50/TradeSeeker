@@ -1,0 +1,2 @@
+{"date": "2026-11-10", "symbol": "BTC", "direction": "long", "entry": 90000, "exit": 95000, "size": 0.1, "pnl": 500.0, "r_multiple": 2.5, "setup": "trend continuation", "lesson": "Waited for the plan trigger instead of chasing.", "followed_plan": true}
+{"date": "2026-11-18", "symbol": "ETH", "direction": "long", "entry": 3400, "exit": 3200, "size": 1.0, "pnl": -200.0, "r_multiple": -1.0, "setup": "range breakout", "lesson": "Breakout failed; stop was respected.", "followed_plan": true}

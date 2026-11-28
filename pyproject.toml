@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tradeseeker"
+version = "1.0.0"
+description = "TradeSeeker — a crypto skill-pack CLI for paper analysis only"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "CyberBoy50" }]
+keywords = ["crypto", "trading", "paper-trading", "analysis", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.scripts]
+tradeseeker = "tradeseeker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tradeseeker*"]
